@@ -170,6 +170,17 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk)
+Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API.
+
+<details>
+
+### Links
+- [Repository and usage guide](https://github.com/neomundi-io/neomundi-python-sdk)
+- [Python package](https://pypi.org/project/neomundi/)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
